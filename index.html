@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shree Vaibhav Laxmi Enterprises | Shuttering Contractor Mumbai</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#f4f7fb}
+
+/* HEADER */
+header{background:#0b4da2;color:#fff;padding:15px 30px}
+.top{display:flex;justify-content:space-between;flex-wrap:wrap;font-size:14px}
+
+/* NAV */
+nav{background:#fff;padding:10px 30px;box-shadow:0 2px 6px rgba(0,0,0,.1)}
+nav ul{list-style:none;display:flex;flex-wrap:wrap}
+nav li{margin-right:20px}
+nav a{text-decoration:none;color:#0b4da2;font-weight:bold}
+
+/* SLIDER */
+.slider{height:450px;position:relative;overflow:hidden}
+.slide{position:absolute;width:100%;height:100%;background-size:cover;background-position:center;animation:slide 15s infinite}
+.slide:nth-child(1){background-image:url("images/slide1.jpg")}
+.slide:nth-child(2){background-image:url("images/slide2.jpg");animation-delay:5s}
+.slide:nth-child(3){background-image:url("images/slide3.jpg");animation-delay:10s}
+
+@keyframes slide{
+0%{opacity:0}10%{opacity:1}30%{opacity:1}40%{opacity:0}100%{opacity:0}
+}
+
+.slider-text{
+position:absolute;top:50%;left:50%;
+transform:translate(-50%,-50%);
+background:rgba(11,77,162,.75);
+padding:30px;color:#fff;text-align:center
+}
+
+/* SECTION */
+section{padding:50px 30px}
+.title{text-align:center;color:#0b4da2;margin-bottom:30px}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#fff;box-shadow:0 0 10px rgba(0,0,0,.1)}
+.card img{width:100%;height:200px;object-fit:cover}
+.card div{padding:15px}
+
+/* FORM */
+form{max-width:500px;margin:auto;background:#fff;padding:25px;box-shadow:0 0 10px rgba(0,0,0,.1)}
+input,textarea{width:100%;padding:10px;margin-bottom:10px}
+button{background:#0b4da2;color:#fff;border:none;padding:12px;width:100%;font-size:16px}
+
+/* FOOTER */
+footer{background:#0b4da2;color:#fff;text-align:center;padding:20px}
+
+/* WHATSAPP */
+.whatsapp{position:fixed;bottom:20px;right:20px}
+.whatsapp img{width:60px}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="top">
+    <div>📍 Ghatkopar, Mumbai, India</div>
+    <div>📞 +91 9167004003 | ✉ shreevaibhavlaxmienterprises@gmail.com</div>
+  </div>
+</header>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About Us</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HOME -->
+<div id="home" class="slider">
+  <div class="slide"></div>
+  <div class="slide"></div>
+  <div class="slide"></div>
+
+  <div class="slider-text">
+    <h1>Expert Shuttering Contractors</h1>
+    <p>Reliable & Quality RCC Formwork Solutions</p>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+<h2 class="title">About Us</h2>
+<p style="max-width:900px;margin:auto;text-align:center">
+<strong>Shree Vaibhav Laxmi Enterprises</strong>, led by <b>Mr. Nitin C Patel</b>,
+is a trusted shuttering contractor in Mumbai.
+We specialize in RCC slab, column & beam shuttering
+with strong quality, safety and perfect finishing.
+</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2 class="title">Our Services</h2>
+<div class="grid">
+<div class="card"><div>RCC Slab Shuttering</div></div>
+<div class="card"><div>Column & Beam Shuttering</div></div>
+<div class="card"><div>Residential Projects</div></div>
+<div class="card"><div>Commercial Formwork</div></div>
+</div>
+</section>
+
+<!-- GALLERY (6 REALISTIC SHUTTERING IMAGES) -->
+<section id="gallery">
+<h2 class="title">Shuttering Work Gallery</h2>
+<div class="grid">
+<div class="card"><img src="images/shutter1.jpg"></div>
+<div class="card"><img src="images/shutter2.jpg"></div>
+<div class="card"><img src="images/shutter3.jpg"></div>
+<div class="card"><img src="images/shutter4.jpg"></div>
+<div class="card"><img src="images/shutter5.jpg"></div>
+<div class="card"><img src="images/shutter6.jpg"></div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2 class="title">Contact & Enquiry</h2>
+
+<!-- EMAIL FORM -->
+<form action="https://formsubmit.co/shreevaibhavlaxmienterprises@gmail.com" method="POST">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="text" name="phone" placeholder="Phone Number" required>
+<textarea name="message" placeholder="Message" required></textarea>
+<input type="hidden" name="_subject" value="New Shuttering Enquiry">
+<input type="hidden" name="_captcha" value="false">
+<button type="submit">Send Email</button>
+</form>
+
+<br><br>
+
+<!-- GOOGLE MAP -->
+<div style="max-width:900px;margin:auto">
+<iframe 
+src="https://www.google.com/maps?q=Ghatkopar,Mumbai&output=embed"
+width="100%" height="300" style="border:0;" allowfullscreen loading="lazy">
+</iframe>
+</div>
+</section>
+
+<footer>
+© 2025 Shree Vaibhav Laxmi Enterprises | Shuttering Contractor – Mumbai
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<div class="whatsapp">
+<a href="https://wa.me/919167004003" target="_blank">
+<img src="images/whatsapp.png">
+</a>
+</div>
+
+</body>
+</html>
